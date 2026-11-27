@@ -7,7 +7,9 @@
     android:layout_height="match_parent"
     android:layout_margin="20dp"
     android:orientation="vertical"
-    tools:context=".LoginActivity">
+    tools:context=".LoginActivity"
+    android:background="@color/white"
+    >
 
     <ImageView
         android:layout_width="150dp"
@@ -67,5 +69,5 @@
         android:text="Cadastrar"
         android:textSize="20sp"
         app:cornerRadius="2dp" />
-
+    
 </LinearLayout>
