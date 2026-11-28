@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:padding="24dp"
-    android:background="#FAFAFA">
+    android:background="#FAFAFA"
+    >
 
     <TextView
         android:layout_width="match_parent"
@@ -93,7 +95,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:layout_marginBottom="28dp">
+        android:layout_marginBottom="16dp">
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnSalvar"
@@ -122,14 +124,15 @@
              />
     </LinearLayout>
 
-    <TextView
-        android:id="@+id/txtVoltarMenu"
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnVoltarMenu"
+        style="@style/Widget.Material3.Button.TextButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:text="Voltar ao Menu"
+        android:textAllCaps="false"
         android:textSize="16sp"
         android:textStyle="bold"
-        android:textColor="#D32F2F"
-        android:padding="12dp" />
+        android:textColor="#D32F2F" />
 </LinearLayout>
