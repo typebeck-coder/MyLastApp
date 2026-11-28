@@ -11,116 +11,134 @@
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Cadastro de Estudo"
-        android:textSize="26sp"
-        android:textStyle="bold"
-        android:textColor="#1A1D20"
-        android:gravity="center"
         android:layout_marginTop="16dp"
-        android:layout_marginBottom="4dp" />
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Preencha os dados da sua sessão"
-        android:textSize="14sp"
-        android:textColor="#6C757D"
+        android:layout_marginBottom="4dp"
         android:gravity="center"
-        android:layout_marginBottom="28dp" />
+        android:text="Cadastro de Estudo"
+        android:textColor="#1A1D20"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="28dp"
+        android:gravity="center"
+        android:text="Preencha os dados da sua sessão"
+        android:textColor="#6C757D"
+        android:textSize="14sp" />
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
         android:text="Disciplina"
+        android:textColor="#1A1D20"
         android:textSize="15sp"
-        android:textStyle="bold"
-        android:textColor="#1A1D20"
-        android:layout_marginBottom="6dp" />
+        android:textStyle="bold" />
 
-    <EditText
-        android:id="@+id/edtDisciplina"
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
         android:layout_width="match_parent"
-        android:layout_height="52dp"
-        android:hint="Ex: Programação Mobile"
-        android:textColor="#1A1D20"
-        android:textColorHint="#9CA3AF"
-        android:paddingStart="16dp"
-        android:paddingEnd="16dp"
-        android:inputType="textCapSentences"
-        android:layout_marginBottom="18dp" />
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="18dp"
+        >
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edtDisciplina"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ex: Programação Mobile"
+            android:inputType="textCapSentences"
+            android:textColor="#1A1D20"
+            android:textColorHint="#9CA3AF" />
+    </com.google.android.material.textfield.TextInputLayout>
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
         android:text="Atividade"
+        android:textColor="#1A1D20"
         android:textSize="15sp"
-        android:textStyle="bold"
-        android:textColor="#1A1D20"
-        android:layout_marginBottom="6dp" />
+        android:textStyle="bold" />
 
-    <EditText
-        android:id="@+id/edtAtividade"
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
         android:layout_width="match_parent"
-        android:layout_height="115dp"
-        android:hint="Descreva o que você estudou..."
-        android:textColor="#1A1D20"
-        android:textColorHint="#9CA3AF"
-        android:padding="16dp"
-        android:gravity="top|start"
-        android:inputType="textMultiLine|textCapSentences"
-        android:layout_marginBottom="18dp" />
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="18dp"
+        >
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edtAtividade"
+            android:layout_width="match_parent"
+            android:layout_height="115dp"
+            android:gravity="top|start"
+            android:hint="Descreva o que você estudou..."
+            android:inputType="textMultiLine|textCapSentences"
+            android:textColor="#1A1D20"
+            android:textColorHint="#9CA3AF" />
+    </com.google.android.material.textfield.TextInputLayout>
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
         android:text="Horas estudadas"
+        android:textColor="#1A1D20"
         android:textSize="15sp"
-        android:textStyle="bold"
-        android:textColor="#1A1D20"
-        android:layout_marginBottom="6dp" />
+        android:textStyle="bold" />
 
-    <EditText
-        android:id="@+id/edtHoras"
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
         android:layout_width="match_parent"
-        android:layout_height="52dp"
-        android:hint="Ex: 2.5"
-        android:textColor="#1A1D20"
-        android:textColorHint="#9CA3AF"
-        android:paddingStart="16dp"
-        android:paddingEnd="16dp"
-        android:inputType="numberDecimal"
-        android:layout_marginBottom="28dp" />
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="28dp"
+        >
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edtHoras"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ex: 2.5"
+            android:inputType="numberDecimal"
+            android:textColor="#1A1D20"
+            android:textColorHint="#9CA3AF" />
+    </com.google.android.material.textfield.TextInputLayout>
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_marginBottom="16dp">
+        android:layout_marginBottom="16dp"
+        android:orientation="horizontal">
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnSalvar"
             android:layout_width="0dp"
             android:layout_height="56dp"
-            android:layout_weight="1"
             android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:backgroundTint="#1D5CD6"
             android:text="Salvar"
             android:textAllCaps="false"
+            android:textColor="#FFFFFF"
             android:textSize="16sp"
             android:textStyle="bold"
-            android:textColor="#FFFFFF"
              />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnLimpar"
             android:layout_width="0dp"
             android:layout_height="56dp"
-            android:layout_weight="1"
             android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:backgroundTint="#FFFFFF"
             android:text="Limpar"
             android:textAllCaps="false"
+            android:textColor="#1A1D20"
             android:textSize="16sp"
             android:textStyle="bold"
-            android:textColor="#1A1D20"
              />
     </LinearLayout>
 
@@ -132,7 +150,8 @@
         android:layout_gravity="center"
         android:text="Voltar ao Menu"
         android:textAllCaps="false"
+        android:textColor="#D32F2F"
         android:textSize="16sp"
-        android:textStyle="bold"
-        android:textColor="#D32F2F" />
+        android:textStyle="bold" />
+
 </LinearLayout>

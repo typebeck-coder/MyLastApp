@@ -12,18 +12,44 @@
     >
 
     <ImageView
-        android:layout_width="150dp"
-        android:layout_height="150dp"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
         android:layout_gravity="center_horizontal"
-        android:layout_margin="20dp"
+        android:layout_marginBottom="16dp"
         android:src="@drawable/logo" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:gravity="center"
+        android:text="Bem-vindo de volta"
+        android:textColor="#1A1D20"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="28dp"
+        android:gravity="center"
+        android:text="Faça login para acessar seus estudos"
+        android:textColor="#6C757D"
+        android:textSize="14sp" />
 
     <com.google.android.material.textfield.TextInputLayout
         android:id="@+id/txtEmail"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="20dp"
+        android:layout_marginBottom="16dp"
         android:hint="Insira seu e-mail"
+        app:boxBackgroundColor="#FFFFFF"
+        app:boxCornerRadiusBottomEnd="12dp"
+        app:boxCornerRadiusBottomStart="12dp"
+        app:boxCornerRadiusTopEnd="12dp"
+        app:boxCornerRadiusTopStart="12dp"
+        app:boxStrokeColor="#1D5CD6"
         app:endIconMode="clear_text"
         app:startIconDrawable="@drawable/baseline_email">
 
@@ -31,15 +57,23 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:inputType="textEmailAddress"
-            android:maxLength="50" />
+            android:maxLength="50"
+            android:textColor="#1A1D20" />
     </com.google.android.material.textfield.TextInputLayout>
 
     <com.google.android.material.textfield.TextInputLayout
         android:id="@+id/txtSenha"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="20dp"
+        android:layout_marginBottom="28dp"
         android:hint="Insira sua senha"
+        app:boxBackgroundColor="#FFFFFF"
+        app:boxCornerRadiusBottomEnd="12dp"
+        app:boxCornerRadiusBottomStart="12dp"
+        app:boxCornerRadiusTopEnd="12dp"
+        app:boxCornerRadiusTopStart="12dp"
+        app:boxStrokeColor="#1D5CD6"
         app:endIconMode="password_toggle"
         app:startIconDrawable="@drawable/baseline_lock">
 
@@ -47,27 +81,35 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:inputType="textPassword"
-            android:maxLength="16" />
+            android:maxLength="16"
+            android:textColor="#1A1D20" />
     </com.google.android.material.textfield.TextInputLayout>
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnAcessar"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:backgroundTint="#F33D1A"
-        android:padding="15sp"
+        android:layout_height="56dp"
+        android:layout_marginBottom="12dp"
         android:text="Acessar"
-        android:textSize="20sp"
-        app:cornerRadius="2dp" />
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:backgroundTint="#1D5CD6"
+        app:cornerRadius="12dp" />
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnCadastrar"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:backgroundTint="#FA890F"
-        android:padding="15sp"
+        android:layout_height="56dp"
         android:text="Cadastrar"
-        android:textSize="20sp"
-        app:cornerRadius="2dp" />
-    
+        android:textAllCaps="false"
+        android:textColor="#1A1D20"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:backgroundTint="#FFFFFF"
+        app:cornerRadius="12dp"
+        app:strokeColor="#D1D5DB"
+        app:strokeWidth="1dp" />
+
 </LinearLayout>

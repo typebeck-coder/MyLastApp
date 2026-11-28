@@ -66,7 +66,22 @@ public class MenuActivity extends AppCompatActivity {
             @Override
             public void onClick(View view) {
                 startActivity(new Intent(getApplicationContext(), EstatisticaActivity.class));
-                finish();
+            }
+        });
+
+        Button btnAjuda = findViewById(R.id.btnAjuda);
+        btnAjuda.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                startActivity(new Intent(getApplicationContext(), ajudaActivity.class));
+            }
+        });
+
+        Button btnSobreapp = findViewById(R.id.btnSobre);
+        btnSobreapp.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                startActivity(new Intent(getApplicationContext(), sobreappActivity.class));
             }
         });
 
