@@ -29,25 +29,55 @@ public class MenuActivity extends AppCompatActivity {
         btnCadastrarEstudos.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                startActivity(new Intent(getApplicationContext(),cadastrarestudosActivity.class));
+                startActivity(new Intent(getApplicationContext(), cadastrarestudosActivity.class));
                 finish();
             }
         });
 
 
         Button btnSair = findViewById(R.id.btnSair);
-
-            btnSair.setOnClickListener(new View.OnClickListener() {
-                @Override
-                public void onClick(View view) {
-                    finish();
-                }
-
-
-
-
-
-            });
-
+        btnSair.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                finish();
             }
-        }
+
+        });
+
+
+        Button btnConsultarEstudos = findViewById(R.id.btnConsultarEstudos);
+        btnConsultarEstudos.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                startActivity(new Intent(getApplicationContext(), consutarestudoActivity.class));
+            }
+        });
+
+        Button btnPerfilEstudante = findViewById(R.id.btnPerfilEstudante);
+        btnPerfilEstudante.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                startActivity(new Intent(getApplicationContext(), perfilestudanteActivity.class));
+            }
+        });
+
+        Button btnEstatisticas = findViewById(R.id.btnEstatisticas);
+        btnEstatisticas.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                startActivity(new Intent(getApplicationContext(), EstatisticaActivity.class));
+                finish();
+            }
+        });
+
+
+
+
+
+
+
+
+
+
+    }
+}

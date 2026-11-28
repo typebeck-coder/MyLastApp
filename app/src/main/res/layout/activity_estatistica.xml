@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".EstatisticaActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="#F8F9FA">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estatísticas"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1A1D20"
+            android:gravity="center"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acompanhe seu desempenho geral"
+            android:textSize="14sp"
+            android:textColor="#6C757D"
+            android:gravity="center"
+            android:layout_marginBottom="28dp" />
+
+        <!-- Cartão 1: Total de estudos -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="20dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Total de estudos"
+                android:textSize="15sp"
+                android:textColor="#6C757D"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/txtTotalEstudos"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#1D5CD6" />
+        </LinearLayout>
+
+        <!-- Cartão 2: Horas estudadas -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="20dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Horas estudadas"
+                android:textSize="15sp"
+                android:textColor="#6C757D"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/txtHorasEstudadas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="25"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#1D5CD6" />
+        </LinearLayout>
+
+        <!-- Cartão 3: Média por estudo -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="20dp"
+            android:layout_marginBottom="28dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Média por estudo"
+                android:textSize="15sp"
+                android:textColor="#6C757D"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/txtMediaEstudo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2,5 h"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#1D5CD6" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAtualizar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Atualizar"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#1D5CD6"
+            app:cornerRadius="12dp"
+            android:layout_marginBottom="16dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVoltarMenu"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Voltar ao Menu"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#D32F2F" />
+
+    </LinearLayout>
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
