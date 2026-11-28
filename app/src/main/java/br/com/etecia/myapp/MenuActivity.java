@@ -25,12 +25,10 @@ public class MenuActivity extends AppCompatActivity {
         });
 
         Button btnCadastrarEstudos = findViewById(R.id.btnCadastrarEstudos);
-
         btnCadastrarEstudos.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
                 startActivity(new Intent(getApplicationContext(), cadastrarestudosActivity.class));
-                finish();
             }
         });
 

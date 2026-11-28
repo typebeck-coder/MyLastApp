@@ -30,7 +30,15 @@ public class EstatisticaActivity extends AppCompatActivity {
             @Override
             public void onClick(View view) {
                 startActivity(new Intent(getApplicationContext(), Menu.class));
-                finish();
+            }
+        });
+
+        Button btnAtualizar = findViewById(R.id.btnAtualizar);
+        btnAtualizar.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                startActivity(new Intent(getApplicationContext(), EstatisticaActivity.class));
+
             }
         });
     }
