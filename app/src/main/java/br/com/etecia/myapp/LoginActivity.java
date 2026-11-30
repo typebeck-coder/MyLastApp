@@ -35,5 +35,14 @@ public class LoginActivity extends AppCompatActivity {
             }
         });
 
+        Button btnCadastrar = findViewById(R.id.btnCadastrar);
+
+        btnCadastrar.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                startActivity(new Intent(getApplicationContext(), activity_cadastro.class));
+            }
+        });
+
     }
 }
